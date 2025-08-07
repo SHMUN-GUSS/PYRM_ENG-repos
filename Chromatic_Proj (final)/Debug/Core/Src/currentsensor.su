@@ -1,0 +1,2 @@
+../Core/Src/currentsensor.c:12:5:__io_putchar	16	static
+../Core/Src/currentsensor.c:18:7:read_current	40	static

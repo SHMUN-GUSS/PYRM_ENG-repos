@@ -1,0 +1,10 @@
+../Core/Src/tempsensor.c:22:6:DS18B20_StartAll	2
+../Core/Src/tempsensor.c:32:7:DS18B20_ReadTemp	4
+../Core/Src/tempsensor.c:53:16:DS18B20_Reset	1
+../Core/Src/tempsensor.c:81:13:DS18B20_WriteBit	2
+../Core/Src/tempsensor.c:101:16:DS18B20_ReadBit	2
+../Core/Src/tempsensor.c:129:13:DS18B20_WriteByte	2
+../Core/Src/tempsensor.c:138:7:DS18B20_ReadTempByIndex	2
+../Core/Src/tempsensor.c:148:16:DS18B20_ReadByte	3
+../Core/Src/tempsensor.c:160:13:delay_us	2
+../Core/Src/tempsensor.c:174:6:DS18B20_Search_Sensors	19
